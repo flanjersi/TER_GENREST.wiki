@@ -1,5 +1,3 @@
-**# Contexte de l'application :** 
-
 <p>De nos jours l’internet devient de plus en plus omniprésent dans tout ce que nous utilisons. Énormément d’information circule sur le web, mais la plupart de celles-ci possèdent des métadonnées incomplètes.</p>
 <p>En outre, aujourd’hui, les services les plus courrant qui sont utilisés pour transmettre de la données par le web sont les services web (RestFul et SOAP). Nous nous intéressons pour ce projet aux services web RestFul.</p>
 <p>En effet, ceux-ci permettent d'accéder à des données de manière simple du fait que les requêtes HTTP sont utilisés pour les opérations et le format d’envoi et de réponse est du JSON.</p>
