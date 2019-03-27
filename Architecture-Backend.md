@@ -5,4 +5,4 @@
 <li>Le Service web qui communique avec la couche accès au données.</li>
 <li>L’accès aux données.</li>
 </ul>
-<br>************************************* Architecture détaillée photos ************************************</br>
+************************************* <br>Architecture détaillée photos</br> ************************************
