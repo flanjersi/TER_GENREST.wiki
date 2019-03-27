@@ -1,0 +1,3 @@
+<p>Concernant le module de génération du modèle sémantique nous avons simplement construit un objet JSON ayant la syntaxe du format JSON-LD (ajout d'annotation)  à partir des spécifications d’un projet et finalement écrit les données dans un fichier JSON.</p>
+<p>De plus, nous avons utilisés en majorité l’ontologie “Semantic Sensor Network” (SSN) (pour la description des capteurs et interrupteurs ainsi que leurs données) et l’ontologie “Building Topology Ontology” (BOT) pour la description de la topologie d’un bâtiment.</p>
+<p>Nous avons pu ainsi créer un modèle de données sémantique spécifique à la domotique en fonction des spécifications de l’utilisateur.</p>
